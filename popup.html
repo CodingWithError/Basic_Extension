@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Laughs</title>
+    <style>
+      :root {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        color: #111;
+        background-color: #fafafa;
+      }
+
+      body {
+        margin: 0;
+        padding: 1.25rem;
+        width: 260px;
+      }
+
+      h1 {
+        font-size: 1.1rem;
+        margin: 0 0 0.5rem;
+      }
+
+      p {
+        margin: 0 0 1rem;
+        line-height: 1.4;
+      }
+
+      button {
+        cursor: pointer;
+        border: none;
+        background-color: #2563eb;
+        color: #fff;
+        padding: 0.55rem 0.9rem;
+        border-radius: 6px;
+        font-weight: 600;
+      }
+
+      button:active {
+        background-color: #1d4ed8;
+      }
+
+      small {
+        display: block;
+        margin-top: 0.75rem;
+        color: #4b5563;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Quick Laughs</h1>
+    <p id="joke">Click the button to hear a new joke.</p>
+    <button id="jokeButton">Tell me a joke</button>
+    <small>All jokes live directly inside `popup.js`.</small>
+    <script src="popup.js"></script>
+  </body>
+</html>
+

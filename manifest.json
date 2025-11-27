@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Laughs",
+  "description": "Simple starter extension that tells random jokes.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Need a joke?",
+    "default_popup": "popup.html"
+  }
+}
+
